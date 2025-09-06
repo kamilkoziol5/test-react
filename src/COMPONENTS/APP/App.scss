@@ -1,15 +1,14 @@
 body {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
 
-
-    button {
-        background-color: red;
-        padding: 20px;
-        font-size: 2rem;
-        border: none; 
-   }
-    
+  button {
+    background-color: rgb(58, 255, 245);
+    cursor: pointer;
+    padding: 20px;
+    font-size: 2rem;
+    border: none;
+  }
 }
